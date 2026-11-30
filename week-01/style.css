@@ -1,0 +1,22 @@
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+.intro {
+    font-size: 18px;
+    color: green;
+}
+
+#contact {
+
+    margin-top: 20px;
+    color: white;
+    background-color: black;
+    padding: 15px;
+
+
+    border-radius: 10px;
+    border: 2px solid gray;
+
+}
