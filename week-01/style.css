@@ -1,3 +1,11 @@
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+}
+
+
 h1 {
     color: blue;
     text-align: center;
@@ -6,17 +14,46 @@ h1 {
 .intro {
     font-size: 18px;
     color: green;
+    text-align: center;
 }
 
 #contact {
-
     margin-top: 20px;
     color: white;
     background-color: black;
     padding: 15px;
-
-
     border-radius: 10px;
     border: 2px solid gray;
+}
 
+h2 {
+    text-align: center;
+}
+
+.mid {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+img {
+    margin: 0 auto;
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    border: 3px solid black;
+    
+}
+.card{
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 20px;
+    text-align: left;
+}
+#contact:hover {
+    
+    background-color: green;
 }
