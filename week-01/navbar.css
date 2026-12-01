@@ -1,0 +1,44 @@
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222222;
+    padding: 20px;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    list-style: none;
+    color: white;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: white;
+}
+
+.logo {
+
+    color: white;
+    font-weight: bold;
+}
+.menu a:hover{
+    color: #ffd700;
+}
+body{
+    margin: 0;
+}
+@media (max-width: 600px) {
+    .navigation {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .menu {
+        flex-direction: column;
+        gap: 10px;
+        margin: 0;
+        padding: 0;
+    }
+}
