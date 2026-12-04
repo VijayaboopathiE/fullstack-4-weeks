@@ -2,19 +2,21 @@
 
 # Full Stack Development
 
-### A four-week, project-driven learning roadmap
+### A project-driven roadmap for full stack development with AI integration
 
 **Learn the fundamentals. Build real applications. Develop independently.**
 
-A practical path through modern frontend development and Java-based backend engineering.
+A practical path through modern frontend development, Java-based backend engineering and practical AI integration.
 
-![Duration](https://img.shields.io/badge/ROADMAP-4%20WEEKS-334155?style=flat-square) ![Hours](https://img.shields.io/badge/CORE%20STUDY-116%20HOURS-334155?style=flat-square) ![Projects](https://img.shields.io/badge/PROJECTS-3%20MVPs-0f766e?style=flat-square)
+![Duration](https://img.shields.io/badge/ROADMAP-38%20DAYS-334155?style=flat-square) ![Hours](https://img.shields.io/badge/GUIDED%20STUDY-131%20HOURS-334155?style=flat-square) ![Projects](https://img.shields.io/badge/PROJECTS-4%20BUILDS-0f766e?style=flat-square)
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 
 ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-[Overview](#about-this-repository) · [Study plan](#time-commitment) · [Roadmap](#four-week-roadmap) · [Projects](#projects) · [Resources](#recommended-documentation)
+![Spring AI](https://img.shields.io/badge/Spring%20AI-6DB33F?style=flat-square&logo=spring&logoColor=white) ![LLM APIs](https://img.shields.io/badge/LLM%20APIs-475569?style=flat-square)
+
+[Overview](#about-this-repository) · [Study plan](#time-commitment) · [Roadmap](#four-week-roadmap) · [AI integration](#ai-integration-and-independent-project) · [Projects](#projects) · [Resources](#recommended-documentation)
 
 </div>
 
@@ -42,6 +44,7 @@ You can follow the roadmap at your own pace, use the exercises for revision, or 
 | Security | Spring Security, JWT authentication |
 | API documentation and testing | Swagger / OpenAPI, manual API testing, basic automated tests |
 | Developer tools | Git, GitHub, VS Code or another IDE, browser DevTools |
+| AI integration | Spring AI, LLM APIs, prompt design, response handling, API key protection |
 | Deployment | Frontend, backend and database hosting; environment configuration |
 
 **Recommended starting point:** Basic programming knowledge and familiarity with Java and SQL are helpful. HTML, CSS and JavaScript are covered from the fundamentals. Learners new to programming may need additional time.
@@ -55,6 +58,10 @@ You can follow the roadmap at your own pace, use the exercises for revision, or 
 | Sunday | Rest |
 | Weekly focused learning | 29 hours |
 | Four-week focused learning | 116 hours |
+| Guided AI integration (3 days) | 15 hours |
+| Independent AI project (1 day) | 5 hours |
+| Total learning and project target | 136 hours |
+| Final assessments and interview | 4 additional active days |
 
 These are planned study hours, not a requirement to sit at a desk continuously. Split the sessions into smaller blocks, take breaks as needed and prioritise understanding over speed.
 
@@ -80,7 +87,9 @@ flowchart LR
     A[Web fundamentals] --> B[JavaScript & React]
     B --> C[Java & Spring Boot]
     C --> D[Integration & deployment]
-    D --> E[Independent portfolio]
+    D --> E[AI integration]
+    E --> F[Independent AI project]
+    F --> G[Assessments & interview]
 ```
 
 | Phase | Focus | Deliverable |
@@ -89,6 +98,9 @@ flowchart LR
 | 02 · Week 2 | React & Tailwind | Job Tracker MVP |
 | 03 · Week 3 | REST & PostgreSQL | Database-backed API |
 | 04 · Week 4 | Security & integration | Deployed full stack MVP |
+| 05 · Extension | AI integration | Working AI feature |
+| 06 · Portfolio | Independent development | AI-powered full stack application |
+| 07 · Evaluation | Practical tests & interview | Skills review |
 
 ### Week 1 — Web fundamentals and JavaScript
 
@@ -176,15 +188,52 @@ flowchart LR
 
 ---
 
+## AI integration and independent project
+
+**Goal:** Add useful AI capabilities to a full stack application without training a model from scratch. Learn how to call a language model API safely, handle its output and connect it to an existing application.
+
+<details>
+<summary><strong>Four-day AI and portfolio plan</strong></summary>
+
+| Day | Focus | Practice |
+| --- | --- | --- |
+| 29 | LLM basics, prompts, tokens, authentication and API usage | Make a first AI API request |
+| 30 | Spring AI, backend service layer, prompt templates and response handling | Build an AI-enabled REST endpoint |
+| 31 | React integration, loading states, error handling, security and cost controls | Connect an AI feature to the frontend |
+| 32 | Independent AI-powered portfolio project | Build, test, document and attempt deployment |
+
+</details>
+
+```mermaid
+flowchart LR
+    UI[React + Tailwind] --> API[Spring Boot REST API]
+    API --> DB[(PostgreSQL)]
+    API --> AI[Spring AI]
+    AI --> LLM[LLM provider API]
+```
+
+### Engineering essentials
+
+- Keep provider API keys on the backend, using environment variables. Never commit secrets.
+- Set request limits, timeouts and a spending budget; API usage may incur costs.
+- Treat AI-generated responses as untrusted data. Validate outputs and handle failures.
+- Avoid sending sensitive user information to a model unnecessarily.
+- Choose one meaningful AI feature rather than attempting a large chatbot or agent platform.
+
+**Outcome:** Understand how to integrate an existing AI service into a web application, with basic reliability and security controls. This is application engineering, not model training or advanced machine learning.
+
+---
+
 ## Projects
 
-The roadmap includes small exercises throughout and three main MVPs (minimum viable products). The features below are suggested targets, not claims that they are already implemented.
+The roadmap includes small exercises throughout and three guided MVPs (minimum viable products) and one independent AI-powered portfolio project. The features below are suggested targets, not claims that they are already implemented.
 
 | Project | Stack | Core scope |
 | --- | --- | --- |
 | **Job Tracker** | React, Tailwind CSS | Add and manage job applications, display status, filter records and handle forms |
 | **Order & Inventory API** | Java, Spring Boot, PostgreSQL | Product and order CRUD, stock management, validation, error handling and API documentation |
 | **Astrologer Booking App** | React, Tailwind CSS, Spring Boot, PostgreSQL, JWT | User authentication, available appointment slots, booking flow, frontend/backend integration and deployment |
+| **Independent AI-powered application** | React, Tailwind CSS, Spring Boot, PostgreSQL, Spring AI | Authentication, database-backed workflows, one useful AI feature, error handling, tests and documentation |
 
 Small practice projects include a profile page, responsive navbar, grid dashboard, product gallery and shopping bill calculator. Build these first before attempting the larger applications.
 
@@ -192,16 +241,27 @@ Small practice projects include a profile page, responsive navbar, grid dashboar
 
 ## Final assessment and independent portfolio
 
-After the four-week curriculum, reserve four additional learning days to consolidate what you have learned. These are separate from the 116-hour core study target.
+Complete the independent project **before** attempting the final assessments. The full plan spans 38 calendar days: 32 active days and six rest days, including an additional holiday after the portfolio challenge. The days are relative so that anyone can start the roadmap at any time.
 
 | Day | Activity |
 | --- | --- |
-| 29 | Frontend practical assessment |
-| 30 | Backend practical assessment |
-| 31 | Full stack assessment and mock technical interview |
-| 32 | Independent portfolio challenge |
+| 32 | Independent AI-powered portfolio challenge (5-hour target) |
+| 33 | Holiday / complete rest |
+| 34 | Frontend practical assessment |
+| 35 | Rest |
+| 36 | Backend practical assessment |
+| 37 | Full stack and AI integration assessment |
+| 38 | Mock interview and final course evaluation |
 
-For the final portfolio challenge, use official documentation when needed, but avoid AI-generated solutions, hints or copied implementations. The aim is to test whether you can plan, debug and build independently.
+### Independent project rules
+
+- Plan and implement the project independently, without AI-generated code, hints or copied implementations.
+- Official documentation is allowed. An AI API is allowed as part of the application's functionality, not as a development assistant.
+- Include a frontend, backend, database, authentication and one meaningful AI feature.
+- Test core workflows, document setup and limitations, and attempt deployment.
+- Keep the scope realistic for the allotted time; extend the project if necessary rather than sacrificing quality.
+
+The four assessment days are separate from the 136-hour learning and project target. Allow additional time for these tests and any project refinements.
 
 ---
 
@@ -239,6 +299,7 @@ Use official documentation as your primary reference. You do not need to read ev
 - [Tailwind CSS documentation](https://tailwindcss.com/docs)
 - [Learn Java](https://dev.java/learn/)
 - [Spring Boot documentation](https://docs.spring.io/spring-boot/)
+- [Spring AI documentation](https://docs.spring.io/spring-ai/reference/)
 - [Spring Security documentation](https://docs.spring.io/spring-security/reference/)
 - [PostgreSQL documentation](https://www.postgresql.org/docs/)
 - [Git documentation](https://git-scm.com/doc)
@@ -253,10 +314,11 @@ By the end of this roadmap, a learner who completes the exercises and projects s
 - Model relational data and perform database-backed CRUD operations.
 - Implement basic authentication, validation and error handling.
 - Integrate frontend and backend applications and practise deployment.
+- Integrate an LLM API through a Spring Boot backend and handle AI responses safely.
 - Use Git and GitHub confidently in an everyday development workflow.
 - Explain project decisions in interviews and identify areas for further learning.
 
-Four weeks is a starting point, not a promise of mastery or employment. Keep building, revisit difficult concepts, and continue practising beyond the roadmap.
+This roadmap is a starting point, not a promise of mastery or employment. Keep building, revisit difficult concepts, and continue practising beyond the roadmap.
 
 ---
 
