@@ -40,8 +40,14 @@ console.log(increaseSalaries());
 
 
 function findEmployee(id){
-    return(employees.find(employee=>employee.id===id));
 
+    const upt=employees.find(employee=>employee.id===id);
+    if(upt)
+    {
+        return(upt);
+    }
+    return("Employee not found");
+    
 }
 
 
