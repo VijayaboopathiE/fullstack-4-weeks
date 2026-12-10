@@ -35,8 +35,8 @@ document.getElementById("todoForm").addEventListener("submit", (e) => {
 updateCounts();
 });
 function updateCounts(){
-    let tcount=document.querySelectorAll(".list-item");
-    let ccount=document.querySelectorAll(".completed");
+    const tcount=document.querySelectorAll(".list-item");
+    const ccount=document.querySelectorAll(".completed");
 document.getElementById("totalCount").textContent=tcount.length;
 document.getElementById("completedCount").textContent=ccount.length;
 }

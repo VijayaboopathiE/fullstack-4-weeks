@@ -1,0 +1,14 @@
+.name{
+  color: blue;
+}
+
+.degree{
+  color: green;
+}
+.role{
+  font-weight: bold;
+}
+.btn{
+  color: white;
+  background-color: black;
+}
