@@ -27,7 +27,7 @@ function ShoppingCart() {
             <button onClick={() => addProduct("Mouse", 500)}>Add Mouse</button>
 
             {cart.map((Shopping, index) => (
-                <p key={index}>{Shopping.name}-{Shopping.price}</p>
+                <p key={item}>{Shopping.name}-{Shopping.price}</p>
             ))}
             <h3>Total Price: {total}</h3>
 
