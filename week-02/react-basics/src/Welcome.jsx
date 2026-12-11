@@ -4,7 +4,7 @@ function Welcome(){
 
     useEffect(()=>{
         console.log("Welcome component loaded");
-    }[]);
+    },[]);
 
 
     return(
