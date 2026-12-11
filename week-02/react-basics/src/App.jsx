@@ -11,8 +11,16 @@ import LiveName from "./LiveName.jsx";
 import SkillList from "./SkillList.jsx";
 import Employee from "./Employee.jsx";
 import ShoppingCart from "./ShoppingCart.jsx";
+import Welcome from "./Welcome.jsx";
+import Salary from "./Salary.jsx";
+import Visitor from "./Visitors.jsx";
+import ApiDemo from "./ApiDemo.jsx";
+import Users from "./Users.jsx";
+import Registration from "./Registration.jsx";
+import StudentRegistration from "./StudentRegistration.jsx";
 function App() {
-    return <>
+    return( 
+    <>
         <Header />
         <Contact title="Contact Me" color="blue" />
         <Contact title="Hire Me" color="green" />
@@ -28,8 +36,22 @@ function App() {
         <SkillList />
         <Employee />
         <ShoppingCart/>
+        <Welcome />
+        <Salary />
+        <Visitor />
+
+
+
+        <ApiDemo />
+
+        <Users />
+
+        <Registration />
+
+        <StudentRegistration />
 
     </>
+    );
 }
 
 export default App;
