@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 function App() {
   const [collapsed, setCollapsed] = useState(false);
@@ -13,13 +13,29 @@ function App() {
     status: "Applied"
   });
 
-  const [jobs, setJobs] = useState([]);
+  const [jobs, setJobs] = useState(()=>{
+    const savedJobs=localStorage.getItem("jobs");
+     return savedJobs ? JSON.parse(savedJobs) : [];
+  });
+  useEffect(()=>{
+  localStorage.setItem("jobs",JSON.stringify(jobs));
+  
+},[jobs]);
+
+
+
   const [selectedJob, setSelectedJob] = useState(null);
   const [searchText, setSearchText] = useState("");
   const filteredJobs = jobs.filter(job =>
     job.companyName.toLowerCase().includes(searchText.toLowerCase())
   );
-  const [darkMode, setDarkMode] = useState(false);
+  const [darkMode, setDarkMode] = useState(()=>{
+    const savedThemes=localStorage.getItem("theme");
+    return savedThemes?JSON.parse(savedThemes):[];
+  });
+  useEffect(()=>{
+    localStorage.setItem("darkMode",JSON.stringify(darkMode));
+  },[darkMode]);
 
   function toggleSidebar() {
     setCollapsed(prev => !prev);
@@ -150,7 +166,7 @@ function App() {
               <p className={`${darkMode?"text-gray-100":"text-gray-900"} text-lg font-medium `}>{selectedJob.jobTitle}</p>
               <h3 className={`${darkMode?"text-gray-100":"text-gray-900"} text-lg font-bold  mb-2`}>Job Description</h3>
               <p className={`${darkMode?"text-gray-300":"text-gray-700"} text-base leading-relaxed whitespace-pre-wrap`}>{selectedJob.description}</p>
-              <button className={`${darkMode?"bg-gray-600":"bg-gray-800"} text-white p-3 rounded-xl`} onClick={() => setSelectedJob(null)}>Back to Job List</button>
+              <button className={`${darkMode?"bg-blue-800":"bg-gray-800"} text-white p-3 rounded-xl`} onClick={() => setSelectedJob(null)}>Back to Job List</button>
             </div>
           )}
           {
