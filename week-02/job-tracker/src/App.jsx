@@ -30,8 +30,8 @@ function App() {
     job.companyName.toLowerCase().includes(searchText.toLowerCase())
   );
   const [darkMode, setDarkMode] = useState(()=>{
-    const savedThemes=localStorage.getItem("theme");
-    return savedThemes?JSON.parse(savedThemes):[];
+    const savedThemes=localStorage.getItem("darkMode");
+    return savedThemes?JSON.parse(savedThemes):false;
   });
   useEffect(()=>{
     localStorage.setItem("darkMode",JSON.stringify(darkMode));
